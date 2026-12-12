@@ -1,0 +1,74 @@
+{
+  "version": "1.0.4",
+  "notes": "- NEXRUX AUDIO name and logo everywhere, including the phone screen and the home-screen icon.\n- Phones and browsers always get the newest page after an update (no old copy stuck in the cache).\n- Phone Link tab: real pairing card (forget pairing on this phone).\n- Updates: the installer removes page files of older versions; a permanent download link for the newest version.\n- Licence notices attached to every release.\n- Fixed: the GoXLR could show as not connected after the link to its service came back.\n\n- اسم وشعار NEXRUX AUDIO في كل مكان، ومنها شاشة الجوال وأيقونة الشاشة الرئيسية.\n- الجوال والمتصفح يحصلان دائمًا على أحدث صفحة بعد التحديث، فلا تبقى نسخة قديمة في الذاكرة المؤقتة.\n- صفحة «الربط» في الجوال: بطاقة إقران حقيقية مع خيار نسيان الإقران.\n- التحديثات: المثبّت يحذف ملفات الواجهة القديمة، ورابط تحميل دائم لأحدث إصدار.\n- التراخيص مرفقة بكل إصدار.\n- إصلاح: كان GoXLR يظهر أحيانًا «غير متصل» بعد عودة الاتصال بخدمته.",
+  "pub_date": "2026-12-12T00:04:39Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSREdGZW9ob0VwcURXVnN6NnhRRlBGSkM0RjliWUpkZUlaZDJ2RHhhcS9WelhuWFBxRldrTkM5SW9RK3VBNWQ0RjJuTFVFSW94aVhiMWpDRjhCQ0lEeTJicCtFLzNjcVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDMzODc4CWZpbGU6TkVYUlVYIEFVRElPXzEuMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNApVNE9NQU5VQVNNNEYxa2M3UTQ1SmNtdTFNYlNZYkx6bGcyZU00SzI1b1dWWXJCQ09DTjVsTVZSZExSWTk5NUhIOW8rV0RmYWZwdVl4RTF0LzhDc3lCdz09Cg==",
+      "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.0.4/NEXRUX-AUDIO-Setup-1.0.4.exe",
+      "sha256": "7a5c7b1bc5300e5d4fed5bd51f0d5f6f01f0f47428a5dd848b978e3514fa7701",
+      "size": 16212322
+    }
+  },
+  "channel": "stable",
+  "notes_i18n": {
+    "en": "- NEXRUX AUDIO name and logo everywhere, including the phone screen and the home-screen icon.\n- Phones and browsers always get the newest page after an update (no old copy stuck in the cache).\n- Phone Link tab: real pairing card (forget pairing on this phone).\n- Updates: the installer removes page files of older versions; a permanent download link for the newest version.\n- Licence notices attached to every release.\n- Fixed: the GoXLR could show as not connected after the link to its service came back.",
+    "ar": "- اسم وشعار NEXRUX AUDIO في كل مكان، ومنها شاشة الجوال وأيقونة الشاشة الرئيسية.\n- الجوال والمتصفح يحصلان دائمًا على أحدث صفحة بعد التحديث، فلا تبقى نسخة قديمة في الذاكرة المؤقتة.\n- صفحة «الربط» في الجوال: بطاقة إقران حقيقية مع خيار نسيان الإقران.\n- التحديثات: المثبّت يحذف ملفات الواجهة القديمة، ورابط تحميل دائم لأحدث إصدار.\n- التراخيص مرفقة بكل إصدار.\n- إصلاح: كان GoXLR يظهر أحيانًا «غير متصل» بعد عودة الاتصال بخدمته."
+  },
+  "history": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-12T00:04:39Z",
+      "channel": "stable",
+      "notes": {
+        "en": "- NEXRUX AUDIO name and logo everywhere, including the phone screen and the home-screen icon.\n- Phones and browsers always get the newest page after an update (no old copy stuck in the cache).\n- Phone Link tab: real pairing card (forget pairing on this phone).\n- Updates: the installer removes page files of older versions; a permanent download link for the newest version.\n- Licence notices attached to every release.\n- Fixed: the GoXLR could show as not connected after the link to its service came back.",
+        "ar": "- اسم وشعار NEXRUX AUDIO في كل مكان، ومنها شاشة الجوال وأيقونة الشاشة الرئيسية.\n- الجوال والمتصفح يحصلان دائمًا على أحدث صفحة بعد التحديث، فلا تبقى نسخة قديمة في الذاكرة المؤقتة.\n- صفحة «الربط» في الجوال: بطاقة إقران حقيقية مع خيار نسيان الإقران.\n- التحديثات: المثبّت يحذف ملفات الواجهة القديمة، ورابط تحميل دائم لأحدث إصدار.\n- التراخيص مرفقة بكل إصدار.\n- إصلاح: كان GoXLR يظهر أحيانًا «غير متصل» بعد عودة الاتصال بخدمته."
+      }
+    },
+    {
+      "version": "1.0.3",
+      "date": "2026-12-11T23:23:41Z",
+      "channel": "stable",
+      "notes": {
+        "en": "First Run setup in 10 steps (Basic, Default, Advanced, Restore): your first profile is built from your own choices. Clean installer with no ready-made profile list. Startup options: start with Windows in the tray, keep audio control running, clean Exit from the tray. Your settings, profiles and startup choice are kept on update.",
+        "ar": "معالج إعداد أول تشغيل في 10 خطوات (أساسي، قياسي، متقدم، استعادة): يُبنى بروفايلك الأول من اختياراتك. مثبت نظيف بلا قائمة بروفايلات جاهزة. خيارات بدء التشغيل: التشغيل مع Windows في منطقة الإشعارات، واستمرار التحكم بالصوت، وخروج نظيف من منطقة الإشعارات. تبقى إعداداتك وبروفايلاتك واختيار التشغيل التلقائي عند التحديث."
+      }
+    },
+    {
+      "version": "1.0.2",
+      "date": "2026-12-11T22:06:39Z",
+      "channel": "stable",
+      "notes": {
+        "en": "GoXLR driver: install, repair and reinstall TC-Helicon's driver 5.57.0 offline from a local package (your own copy), new Settings → GoXLR Driver section, Windows default sound devices set to the GoXLR in First Run Setup (previous ones saved and restorable), control groups chosen in the wizard.",
+        "ar": "تعريف GoXLR: تثبيت تعريف TC-Helicon 5.57.0 وإصلاحه وإعادة تثبيته دون إنترنت من حزمة محلية (نسختك الخاصة)، وقسم جديد في الإعدادات ← تعريف GoXLR، وضبط أجهزة الصوت الافتراضية في Windows على GoXLR من الإعداد الأول (مع حفظ السابقة وإمكانية استعادتها)، واختيار مجموعات التحكم من المعالج."
+      }
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-12-11T12:34:27Z",
+      "channel": "stable",
+      "notes": {
+        "en": "Bluetooth phone audio: clear diagnosis of pairing problems (0x8007001F), automatic retries, Reconnect button, automatic reopen when the phone reconnects, phone remembered as a speaker, and its own volume in the mixer.",
+        "ar": "صوت الجوال عبر Bluetooth: تشخيص واضح لمشاكل الإقران (0x8007001F)، ومحاولات تلقائية، وزر إعادة الاتصال، وإعادة فتح الصوت تلقائيًا عند عودة الجوال، وتذكّر الجوال كسمّاعة، ومستوى مستقل له في الخلاط."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-11T06:03:53Z",
+      "channel": "stable",
+      "notes": {
+        "en": "NEXRUX AUDIO 1.0.0: full GoXLR control (submix, FX library, sampler, scribble icons), app mixer, phone remote on your network, Bluetooth phone audio, automation, encrypted full backup, safe updates.",
+        "ar": "نكسروكس أوديو 1.0.0: تحكم كامل بـ GoXLR (Submix، مكتبة المؤثرات، السامبلر، أيقونات الشاشات)، خلاط التطبيقات، التحكم من الجوال عبر شبكتك، صوت الجوال عبر Bluetooth، الأتمتة، نسخ احتياطي كامل مشفر، وتحديثات آمنة."
+      }
+    },
+    {
+      "version": "0.9.0",
+      "date": "2026-12-11T04:08:33Z",
+      "channel": "beta",
+      "notes": {
+        "en": "First NEXRUX AUDIO test build.",
+        "ar": "أول نسخة اختبار من نكسروكس أوديو."
+      }
+    }
+  ]
+}

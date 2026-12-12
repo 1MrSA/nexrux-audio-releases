@@ -1,0 +1,39 @@
+name: Problem report / بلاغ مشكلة
+description: Something does not work in NEXRUX AUDIO / شيء لا يعمل في NEXRUX AUDIO
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not post personal data (names, serial numbers, file paths, network addresses).
+        لا تنشر بيانات شخصية (أسماء، أرقام تسلسلية، مسارات ملفات، عناوين شبكة).
+  - type: input
+    id: version
+    attributes:
+      label: NEXRUX AUDIO version / الإصدار
+      description: Settings → About / الإعدادات ← حول
+      placeholder: "1.0.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: GoXLR model / موديل الجهاز
+      options: [GoXLR, GoXLR Mini, None / لا يوجد]
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / إصدار Windows
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / ماذا حدث، وماذا كنت تتوقع؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / خطوات تكرار المشكلة

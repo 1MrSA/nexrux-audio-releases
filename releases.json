@@ -1,0 +1,14 @@
+[
+  {
+    "version": "1.0.4",
+    "channel": "stable",
+    "date": "2026-12-12T00:04:39Z",
+    "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/tag/v1.0.4",
+    "download": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.0.4/NEXRUX-AUDIO-Setup-1.0.4.exe",
+    "sha256": "7a5c7b1bc5300e5d4fed5bd51f0d5f6f01f0f47428a5dd848b978e3514fa7701",
+    "notes": {
+      "en": "- NEXRUX AUDIO name and logo everywhere, including the phone screen and the home-screen icon.\n- Phones and browsers always get the newest page after an update (no old copy stuck in the cache).\n- Phone Link tab: real pairing card (forget pairing on this phone).\n- Updates: the installer removes page files of older versions; a permanent download link for the newest version.\n- Licence notices attached to every release.\n- Fixed: the GoXLR could show as not connected after the link to its service came back.",
+      "ar": "- اسم وشعار NEXRUX AUDIO في كل مكان، ومنها شاشة الجوال وأيقونة الشاشة الرئيسية.\n- الجوال والمتصفح يحصلان دائمًا على أحدث صفحة بعد التحديث، فلا تبقى نسخة قديمة في الذاكرة المؤقتة.\n- صفحة «الربط» في الجوال: بطاقة إقران حقيقية مع خيار نسيان الإقران.\n- التحديثات: المثبّت يحذف ملفات الواجهة القديمة، ورابط تحميل دائم لأحدث إصدار.\n- التراخيص مرفقة بكل إصدار.\n- إصلاح: كان GoXLR يظهر أحيانًا «غير متصل» بعد عودة الاتصال بخدمته."
+    }
+  }
+]

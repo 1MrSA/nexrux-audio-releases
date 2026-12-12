@@ -1,21 +1,30 @@
 {
-  "version": "1.0.4",
-  "notes": "- NEXRUX AUDIO name and logo everywhere, including the phone screen and the home-screen icon.\n- Phones and browsers always get the newest page after an update (no old copy stuck in the cache).\n- Phone Link tab: real pairing card (forget pairing on this phone).\n- Updates: the installer removes page files of older versions; a permanent download link for the newest version.\n- Licence notices attached to every release.\n- Fixed: the GoXLR could show as not connected after the link to its service came back.\n\n- اسم وشعار NEXRUX AUDIO في كل مكان، ومنها شاشة الجوال وأيقونة الشاشة الرئيسية.\n- الجوال والمتصفح يحصلان دائمًا على أحدث صفحة بعد التحديث، فلا تبقى نسخة قديمة في الذاكرة المؤقتة.\n- صفحة «الربط» في الجوال: بطاقة إقران حقيقية مع خيار نسيان الإقران.\n- التحديثات: المثبّت يحذف ملفات الواجهة القديمة، ورابط تحميل دائم لأحدث إصدار.\n- التراخيص مرفقة بكل إصدار.\n- إصلاح: كان GoXLR يظهر أحيانًا «غير متصل» بعد عودة الاتصال بخدمته.",
-  "pub_date": "2026-12-12T00:04:39Z",
+  "version": "1.0.5",
+  "notes": "GoXLR Mini: correct model name; Voice FX, sampler, screens and fader lock hidden (the Mini has none) on desktop and phone; the engine refuses commands for hardware the connected model lacks. Phone Bluetooth: the Connect audio button no longer stays disabled when Windows reports no radio state. Updates: a program file still locked by a closing process is no longer skipped.\n\nGoXLR Mini: اسم الموديل الصحيح، وإخفاء المؤثرات والسامبلر والشاشات وقفل السلايدرات (غير موجودة في Mini) على الكمبيوتر والجوال، والمحرك يرفض أوامر العتاد غير الموجود. بلوتوث الجوال: زر «توصيل الصوت» لم يعد يبقى معطلًا عندما لا يعرض Windows حالة الراديو. التحديثات: لم يعد ملف البرنامج المقفل من عملية تُغلق يُتخطّى.",
+  "pub_date": "2026-12-12T02:42:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSREdGZW9ob0VwcURXVnN6NnhRRlBGSkM0RjliWUpkZUlaZDJ2RHhhcS9WelhuWFBxRldrTkM5SW9RK3VBNWQ0RjJuTFVFSW94aVhiMWpDRjhCQ0lEeTJicCtFLzNjcVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDMzODc4CWZpbGU6TkVYUlVYIEFVRElPXzEuMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNApVNE9NQU5VQVNNNEYxa2M3UTQ1SmNtdTFNYlNZYkx6bGcyZU00SzI1b1dWWXJCQ09DTjVsTVZSZExSWTk5NUhIOW8rV0RmYWZwdVl4RTF0LzhDc3lCdz09Cg==",
-      "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.0.4/NEXRUX-AUDIO-Setup-1.0.4.exe",
-      "sha256": "7a5c7b1bc5300e5d4fed5bd51f0d5f6f01f0f47428a5dd848b978e3514fa7701",
-      "size": 16212322
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSREdGZW9ob0VwcVB3QkdOdFdmbXZEWGVhb0JmYjk4KzBEdWdHT3pVYkY4UUpORnpYZUROSkxrVFNyUjA2eDh2L3JURVpTNUxzeHNtMHpqZm1DUmUrUFlxVDE5VE1VRFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQzMzUyCWZpbGU6TkVYUlVYIEFVRElPXzEuMC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQpUT08wK3IrZFBWenFXc0h1K0YwcjNGSTBhRjBuNEp2OU5MaUwzcjBQVmZPSTJPTUZLbmswb2NYMUkxZngzR3cxT2dTZloxdUphVkttQmsrNUltUE5EQT09Cg==",
+      "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.0.5/NEXRUX-AUDIO-Setup-1.0.5.exe",
+      "sha256": "ba518ec856451d9af7745a8752157711c83684fb24f7c20a2fbbbdd7b9e77015",
+      "size": 16238325
     }
   },
   "channel": "stable",
   "notes_i18n": {
-    "en": "- NEXRUX AUDIO name and logo everywhere, including the phone screen and the home-screen icon.\n- Phones and browsers always get the newest page after an update (no old copy stuck in the cache).\n- Phone Link tab: real pairing card (forget pairing on this phone).\n- Updates: the installer removes page files of older versions; a permanent download link for the newest version.\n- Licence notices attached to every release.\n- Fixed: the GoXLR could show as not connected after the link to its service came back.",
-    "ar": "- اسم وشعار NEXRUX AUDIO في كل مكان، ومنها شاشة الجوال وأيقونة الشاشة الرئيسية.\n- الجوال والمتصفح يحصلان دائمًا على أحدث صفحة بعد التحديث، فلا تبقى نسخة قديمة في الذاكرة المؤقتة.\n- صفحة «الربط» في الجوال: بطاقة إقران حقيقية مع خيار نسيان الإقران.\n- التحديثات: المثبّت يحذف ملفات الواجهة القديمة، ورابط تحميل دائم لأحدث إصدار.\n- التراخيص مرفقة بكل إصدار.\n- إصلاح: كان GoXLR يظهر أحيانًا «غير متصل» بعد عودة الاتصال بخدمته."
+    "en": "GoXLR Mini: correct model name; Voice FX, sampler, screens and fader lock hidden (the Mini has none) on desktop and phone; the engine refuses commands for hardware the connected model lacks. Phone Bluetooth: the Connect audio button no longer stays disabled when Windows reports no radio state. Updates: a program file still locked by a closing process is no longer skipped.",
+    "ar": "GoXLR Mini: اسم الموديل الصحيح، وإخفاء المؤثرات والسامبلر والشاشات وقفل السلايدرات (غير موجودة في Mini) على الكمبيوتر والجوال، والمحرك يرفض أوامر العتاد غير الموجود. بلوتوث الجوال: زر «توصيل الصوت» لم يعد يبقى معطلًا عندما لا يعرض Windows حالة الراديو. التحديثات: لم يعد ملف البرنامج المقفل من عملية تُغلق يُتخطّى."
   },
   "history": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-12T02:42:33Z",
+      "channel": "stable",
+      "notes": {
+        "en": "GoXLR Mini: correct model name; Voice FX, sampler, screens and fader lock hidden (the Mini has none) on desktop and phone; the engine refuses commands for hardware the connected model lacks. Phone Bluetooth: the Connect audio button no longer stays disabled when Windows reports no radio state. Updates: a program file still locked by a closing process is no longer skipped.",
+        "ar": "GoXLR Mini: اسم الموديل الصحيح، وإخفاء المؤثرات والسامبلر والشاشات وقفل السلايدرات (غير موجودة في Mini) على الكمبيوتر والجوال، والمحرك يرفض أوامر العتاد غير الموجود. بلوتوث الجوال: زر «توصيل الصوت» لم يعد يبقى معطلًا عندما لا يعرض Windows حالة الراديو. التحديثات: لم يعد ملف البرنامج المقفل من عملية تُغلق يُتخطّى."
+      }
+    },
     {
       "version": "1.0.4",
       "date": "2026-12-12T00:04:39Z",

@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.1.0",
+    "channel": "stable",
+    "date": "2026-12-12T19:22:48Z",
+    "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/tag/v1.1.0",
+    "download": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.1.0/NEXRUX-AUDIO-Setup-1.1.0.exe",
+    "sha256": "81548cd81a44827f017365d2a06fd23b1bbd5ae4ceb3a4cc2dba88892dba4c89",
+    "notes": {
+      "en": "NEXRUX AUDIO 1.1.0 — Headphone Studio\n- Headphone Studio: a direct EQ for each GoXLR playback channel (System, Game, Chat, Music, Sample) plus an All Channels layer: bass/mid/treble, 10 and 31 bands, parametric, presets, AutoEQ import. It runs inside Windows on the channel itself: no relay, no added delay, faders and routing unchanged, automatic headroom against clipping.\n- Optional and offline: the installer carries Equalizer APO 1.4.2 (free, open source, GNU GPL v2, by Jonas Thedering) unmodified. Nothing is installed until you click \"Enable Headphone Studio\". Its complete source code is attached to this release.\n- Settings → Headphone Studio component: status, version, each channel, repair, restore the original audio settings, remove. GoXLR and GoXLR Mini channels are recognised by their USB id.\n- Undo now covers an app's output change; saved levels include Windows playback device levels.\n- Your profiles, mic, routing, faders, sampler, lighting, Bluetooth, phone pairing and settings are kept. The update switches no EQ on.\nKnown limits: a channel's EQ also reaches the stream mix when that channel is routed to the stream; physical inputs (mic, Line In, Console) are not processed; no compressor or limiter on this path; GoXLR Mini not yet tested on a real device.",
+      "ar": "نكسروكس أوديو 1.1.0 — استوديو السماعات\n- استوديو السماعات: EQ مباشر لكل قناة تشغيل في GoXLR (System وGame وChat وMusic وSample) وطبقة لكل القنوات: Bass/Mid/Treble و10 و31 نطاقًا وEQ بارامتري وإعدادات جاهزة واستيراد AutoEQ. يعمل داخل Windows على القناة نفسها: بلا مرحّل، وبلا تأخير إضافي، والسلايدات والتوجيه كما هي، مع هامش تلقائي يمنع التشبّع.\n- اختياري ويعمل دون إنترنت: يحمل المثبّت Equalizer APO 1.4.2 (مجاني مفتوح المصدر، رخصة GNU GPL v2، من تطوير Jonas Thedering) دون تعديل. لا يُثبَّت شيء حتى تضغط «تفعيل استوديو السماعات». كوده المصدري الكامل مرفق بهذا الإصدار.\n- الإعدادات ← مكوّن استوديو السماعات: الحالة، والإصدار، وكل قناة، والإصلاح، واستعادة إعدادات الصوت الأصلية، والإزالة. يُتعرَّف على قنوات GoXLR وGoXLR Mini بمعرّف USB.\n- التراجع يشمل الآن تغيير مخرج التطبيق، والمستويات المحفوظة تشمل مستويات أجهزة التشغيل في Windows.\n- تبقى بروفايلاتك والمايك والتوجيه والسلايدات والسامبلر والإضاءة وBluetooth والأجهزة المقترنة والإعدادات كما هي. التحديث لا يفعّل أي EQ.\nقيود معروفة: EQ القناة يصل أيضًا إلى مزيج البث إذا كانت القناة موجّهة للبث؛ المداخل الفيزيائية (المايك وLine In وConsole) لا تُعالج؛ لا ضاغط ولا محدِّد في هذا المسار؛ GoXLR Mini لم يُجرَّب بعد على جهاز حقيقي."
+    }
+  },
+  {
     "version": "1.0.5",
     "channel": "stable",
     "date": "2026-12-12T02:42:33Z",

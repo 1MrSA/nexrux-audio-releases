@@ -36,12 +36,15 @@ and from your phone on your home network. It updates itself from this page.
 - **Bluetooth phone audio**, **full backup and restore** (`.nexrux-backup`), Arabic and English.
 - **Starts with Windows** in the system tray; the audio engine keeps running when the window is closed.
 - **Signed updates** inside the app (Stable or Beta channel); your profiles and settings are kept.
+- **Headphone Studio (1.1.0)**: an EQ for each GoXLR playback channel (System, Game, Chat, Music, Sample)
+  and an All Channels layer: bass/mid/treble, 10 and 31 bands, parametric, presets, AutoEQ import.
+  It runs inside Windows on the channel itself: no relay, no extra delay, the faders keep working.
 
 ### Compatible devices
 | Device | Status |
 |---|---|
-| GoXLR (full size) | Supported, tested on real hardware |
-| GoXLR Mini | Supported by the program, **not yet tested on a real device** |
+| GoXLR (full size) | Supported, tested on real hardware (including Headphone Studio) |
+| GoXLR Mini | Supported by the program (detected by its USB id, Headphone Studio included), **not yet tested on a real device** |
 | White / limited-edition models | Same hardware as above, **not tested separately** |
 
 ### System requirements
@@ -59,6 +62,22 @@ and from your phone on your home network. It updates itself from this page.
 
 **Close the official GoXLR App** while you use NEXRUX AUDIO (only one program can control the device).
 NEXRUX AUDIO never removes it; the setup can stop it from starting with Windows if you want.
+
+### Headphone Studio (optional)
+The direct EQ uses **Equalizer APO 1.4.2**, a free open-source program (GNU GPL v2, by Jonas Thedering)
+that NEXRUX AUDIO carries unmodified, so no separate download is needed. Nothing is installed unless you ask:
+1. Open **Headphone Studio** (or **Settings → Headphone Studio component**) and click **Enable Headphone Studio**.
+2. NEXRUX AUDIO checks the installer's fingerprint and runs it. Windows asks for administrator rights; the
+   installer is not code-signed by its author, so Windows may warn — that is expected.
+3. In the **Device Selector** window, tick only the GoXLR playback channels: **System, Game, Chat, Music,
+   Sample** (not the microphone, Chat Mic or Broadcast Stream Mix), then OK. The sound stops for a few seconds.
+4. Pick a channel tab, switch it on and shape the sound. No PC restart; the GoXLR driver, firmware, routing
+   and faders are not changed.
+
+Good to know: a channel's EQ is heard on your headphones **and** reaches the stream mix if that channel is
+routed to the stream. Physical inputs (mic, Line In, Console) are not processed. After reinstalling the GoXLR
+driver, use **Repair** in the same settings section. **Restore original audio settings** and **Remove the
+component** are there too.
 
 ### The GoXLR driver
 The GoXLR needs TC-Helicon's own USB audio driver. It is **not included** in this download (TC-Helicon's
@@ -106,12 +125,15 @@ personal data.
 - **صوت الجوال عبر Bluetooth**، و**نسخ احتياطي واستعادة كاملة** (`.nexrux-backup`)، وواجهة عربية وإنجليزية.
 - **يبدأ مع Windows** مصغرًا في منطقة الإشعارات، ويبقى المحرك يعمل عند إغلاق النافذة.
 - **تحديثات موقّعة** من داخل البرنامج (قناة مستقرة أو تجريبية)، مع الحفاظ على بروفايلاتك وإعداداتك.
+- **استوديو السماعات (1.1.0):** EQ لكل قناة تشغيل في GoXLR (System وGame وChat وMusic وSample) وطبقة لكل القنوات:
+  - Bass/Mid/Treble، و10 و31 نطاقًا، وEQ بارامتري، وإعدادات جاهزة، واستيراد AutoEQ.
+  - يعمل داخل Windows على القناة نفسها: بلا مرحّل، وبلا تأخير إضافي، وتبقى السلايدات تعمل.
 
 ### الأجهزة المتوافقة
 | الجهاز | الحالة |
 |---|---|
-| GoXLR (الحجم الكامل) | مدعوم ومجرَّب على جهاز حقيقي |
-| GoXLR Mini | مدعوم في البرنامج، **ولم يُجرَّب بعد على جهاز حقيقي** |
+| GoXLR (الحجم الكامل) | مدعوم ومجرَّب على جهاز حقيقي (ومعه استوديو السماعات) |
+| GoXLR Mini | مدعوم في البرنامج (يُتعرَّف عليه بمعرّف USB، ومعه استوديو السماعات)، **ولم يُجرَّب بعد على جهاز حقيقي** |
 | الموديلات البيضاء والإصدارات الخاصة | نفس العتاد السابق، **ولم تُجرَّب بشكل منفصل** |
 
 ### المتطلبات
@@ -131,6 +153,26 @@ personal data.
 **أغلق برنامج GoXLR الرسمي** أثناء استخدام NEXRUX AUDIO، فلا يتحكم بالجهاز إلا برنامج واحد في كل مرة.
 - لا يحذف NEXRUX AUDIO البرنامج الرسمي أبدًا.
 - يستطيع الإعداد الأول إيقاف تشغيله مع Windows إن أردت.
+
+### استوديو السماعات (اختياري)
+يعتمد الـ EQ المباشر على **Equalizer APO 1.4.2**، وهو برنامج مجاني مفتوح المصدر (رخصة GNU GPL v2، من تطوير Jonas Thedering).
+يرفقه NEXRUX AUDIO دون تعديل، فلا تحتاج إلى تنزيله بنفسك. ولا يُثبَّت شيء إلا بطلبك:
+1. افتح **استوديو السماعات** (أو **الإعدادات ← مكوّن استوديو السماعات**)، واضغط **تفعيل استوديو السماعات**.
+2. يتحقق البرنامج من بصمة المثبّت ثم يشغّله:
+   - يطلب Windows صلاحيات المسؤول.
+   - المثبّت غير موقّع رقميًا من مطوره، فقد يحذّرك Windows. هذا متوقع.
+3. في نافذة **Device Selector**، اختر قنوات تشغيل GoXLR فقط: **System وGame وChat وMusic وSample**.
+   - لا تختر المايك أو Chat Mic أو Broadcast Stream Mix.
+   - اضغط OK. يتوقف الصوت بضع ثوانٍ.
+4. اختر تبويب قناة، وفعّلها، واضبط الصوت.
+   - لا يحتاج الكمبيوتر إلى إعادة تشغيل.
+   - لا يتغير تعريف GoXLR ولا الـ Firmware ولا التوجيه ولا السلايدات.
+
+معلومات مهمة:
+- تسمع EQ القناة في السماعة، **ويصل أيضًا** إلى مزيج البث إذا كانت القناة موجّهة إلى البث.
+- المداخل الفيزيائية (المايك وLine In وConsole) لا تُعالج.
+- بعد إعادة تثبيت تعريف GoXLR، استخدم **الإصلاح** في نفس قسم الإعدادات.
+- في القسم نفسه: **استعادة إعدادات الصوت الأصلية** و**إزالة المكوّن**.
 
 ### تعريف GoXLR
 - يحتاج الجهاز إلى تعريف الصوت الخاص بـ TC-Helicon.

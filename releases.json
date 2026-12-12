@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.0.5",
+    "channel": "stable",
+    "date": "2026-12-12T02:42:33Z",
+    "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/tag/v1.0.5",
+    "download": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.0.5/NEXRUX-AUDIO-Setup-1.0.5.exe",
+    "sha256": "ba518ec856451d9af7745a8752157711c83684fb24f7c20a2fbbbdd7b9e77015",
+    "notes": {
+      "en": "GoXLR Mini: correct model name; Voice FX, sampler, screens and fader lock hidden (the Mini has none) on desktop and phone; the engine refuses commands for hardware the connected model lacks. Phone Bluetooth: the Connect audio button no longer stays disabled when Windows reports no radio state. Updates: a program file still locked by a closing process is no longer skipped.",
+      "ar": "GoXLR Mini: اسم الموديل الصحيح، وإخفاء المؤثرات والسامبلر والشاشات وقفل السلايدرات (غير موجودة في Mini) على الكمبيوتر والجوال، والمحرك يرفض أوامر العتاد غير الموجود. بلوتوث الجوال: زر «توصيل الصوت» لم يعد يبقى معطلًا عندما لا يعرض Windows حالة الراديو. التحديثات: لم يعد ملف البرنامج المقفل من عملية تُغلق يُتخطّى."
+    }
+  },
+  {
     "version": "1.0.4",
     "channel": "stable",
     "date": "2026-12-12T00:04:39Z",

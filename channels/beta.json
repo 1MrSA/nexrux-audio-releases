@@ -1,21 +1,219 @@
 {
-  "version": "1.1.0",
-  "notes": "NEXRUX AUDIO 1.1.0 — Headphone Studio\n- Headphone Studio: a direct EQ for each GoXLR playback channel (System, Game, Chat, Music, Sample) plus an All Channels layer: bass/mid/treble, 10 and 31 bands, parametric, presets, AutoEQ import. It runs inside Windows on the channel itself: no relay, no added delay, faders and routing unchanged, automatic headroom against clipping.\n- Optional and offline: the installer carries Equalizer APO 1.4.2 (free, open source, GNU GPL v2, by Jonas Thedering) unmodified. Nothing is installed until you click \"Enable Headphone Studio\". Its complete source code is attached to this release.\n- Settings → Headphone Studio component: status, version, each channel, repair, restore the original audio settings, remove. GoXLR and GoXLR Mini channels are recognised by their USB id.\n- Undo now covers an app's output change; saved levels include Windows playback device levels.\n- Your profiles, mic, routing, faders, sampler, lighting, Bluetooth, phone pairing and settings are kept. The update switches no EQ on.\nKnown limits: a channel's EQ also reaches the stream mix when that channel is routed to the stream; physical inputs (mic, Line In, Console) are not processed; no compressor or limiter on this path; GoXLR Mini not yet tested on a real device.\n\nنكسروكس أوديو 1.1.0 — استوديو السماعات\n- استوديو السماعات: EQ مباشر لكل قناة تشغيل في GoXLR (System وGame وChat وMusic وSample) وطبقة لكل القنوات: Bass/Mid/Treble و10 و31 نطاقًا وEQ بارامتري وإعدادات جاهزة واستيراد AutoEQ. يعمل داخل Windows على القناة نفسها: بلا مرحّل، وبلا تأخير إضافي، والسلايدات والتوجيه كما هي، مع هامش تلقائي يمنع التشبّع.\n- اختياري ويعمل دون إنترنت: يحمل المثبّت Equalizer APO 1.4.2 (مجاني مفتوح المصدر، رخصة GNU GPL v2، من تطوير Jonas Thedering) دون تعديل. لا يُثبَّت شيء حتى تضغط «تفعيل استوديو السماعات». كوده المصدري الكامل مرفق بهذا الإصدار.\n- الإعدادات ← مكوّن استوديو السماعات: الحالة، والإصدار، وكل قناة، والإصلاح، واستعادة إعدادات الصوت الأصلية، والإزالة. يُتعرَّف على قنوات GoXLR وGoXLR Mini بمعرّف USB.\n- التراجع يشمل الآن تغيير مخرج التطبيق، والمستويات المحفوظة تشمل مستويات أجهزة التشغيل في Windows.\n- تبقى بروفايلاتك والمايك والتوجيه والسلايدات والسامبلر والإضاءة وBluetooth والأجهزة المقترنة والإعدادات كما هي. التحديث لا يفعّل أي EQ.\nقيود معروفة: EQ القناة يصل أيضًا إلى مزيج البث إذا كانت القناة موجّهة للبث؛ المداخل الفيزيائية (المايك وLine In وConsole) لا تُعالج؛ لا ضاغط ولا محدِّد في هذا المسار؛ GoXLR Mini لم يُجرَّب بعد على جهاز حقيقي.",
-  "pub_date": "2026-12-12T19:22:48Z",
+  "version": "1.1.1-beta.2",
+  "notes": "Usability and refinement update (fixes and clarity only; beta channel, does not replace 1.1.0 Stable).\nImproved:\n- Faders: every page shows the letter, the channel the fader really controls and its custom screen text, with a notice when a screen names another channel. Nothing is renamed by itself.\n- One set of states everywhere (connected, ready, active, saved but not applied, preview only, paused...), always with words.\n- Headphones & EQ: tabs, and a plain warning when the EQ does not reach your sound yet (0 of 5 channels set up). Graph with axes and values.\n- Application Mixer: running apps first, closed apps folded, search, filters, favourites; drag an app onto a group; each app shows where its sound goes.\n- Audio Routing: \"Who hears what\" in plain words, follow one channel, optional cables; the matrix is in Standard too.\n- Settings with an index and search; Profiles & Automation as tabs, paused rules shown, Test is a dry run; Custom Workspace editor with preview, templates, Save and Cancel.\n- Microphone: clickable chain, mic check, EQ with dB axis; Basic mode keeps the microphone.\n- Arabic: familiar terms, numbers and units in reading order.\nFixed:\n- Mobile Remote: the preview inside the app never connected. Root cause fixed.\n- Words glued together, grey input fields, RGB values cut in narrow windows, lighting model below the window at 200% scaling.\nKnown limits:\n- The phone remote was checked in the app only, not on a real phone.\n- GoXLR Mini and the white model are tested by simulation only.\n\nتحديث سهولة الاستخدام والتحسينات (إصلاحات ووضوح فقط؛ قناة Beta، ولا يستبدل الإصدار المستقر 1.1.0).\nتحسينات:\n- السلايدرات: كل صفحة تعرض الحرف والقناة التي يتحكم بها السلايدر فعلًا ونص شاشته المخصص، مع تنبيه حين تذكر الشاشة قناة أخرى. لا يُعاد تسمية أي شيء تلقائيًا.\n- نظام حالات موحّد في كل الصفحات (متصل، جاهز، نشط، محفوظ وغير مطبّق، معاينة فقط، معلّق...) وبالكلمات دائمًا.\n- السماعات والمعادل (EQ): تبويبات، وتنبيه واضح حين لا يصل المعادل إلى صوتك بعد (0 من 5 قنوات مهيأة). رسم بمحاور وقيم.\n- ميكسر التطبيقات: التطبيقات العاملة أولًا والمغلقة مطوية، وبحث وتصفية ومفضلة؛ اسحب التطبيق إلى مجموعة؛ ويظهر مسار صوت كل تطبيق.\n- التوجيه الصوتي: «من يسمع ماذا» بكلمات بسيطة، وتتبّع قناة واحدة، والكابلات اختيارية؛ والمصفوفة متاحة في الوضع القياسي أيضًا.\n- إعدادات بفهرس وبحث؛ الملفات الشخصية والأتمتة في تبويبين مع إظهار القواعد المعلّقة واختبار تجريبي دون تنفيذ؛ ومحرر مساحة العمل المخصصة بمعاينة وقوالب وحفظ وإلغاء.\n- المايك: سلسلة قابلة للنقر، وفحص المايك، ومعادل بمحور ديسيبل؛ والوضع الأساسي يُبقي المايك.\n- العربية: مصطلحات مألوفة، والأرقام والوحدات بترتيب القراءة الصحيح.\nإصلاحات:\n- التحكم من الجوال: المعاينة داخل البرنامج لم تكن تتصل أبدًا. أُصلح السبب الجذري.\n- كلمات ملتصقة، وحقول رمادية، وقيم RGB مقصوصة في النوافذ الضيقة، ومجسم الإضاءة أسفل النافذة بتكبير 200%.\nقيود معروفة:\n- التحكم من الجوال فُحص داخل البرنامج فقط، لا على هاتف فعلي.\n- GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط.",
+  "pub_date": "2026-12-16T14:09:32Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSREdGZW9ob0VwcU1vN2Z2RnJ2QW5BTC84dTQ1Qk1YdEhEa0hlSzIwNmpORkxWS3VZWjBobDdNSkRhTFZJZUk1S1FCcURhajhENm9hSzRwcTA2M0pBV1d5THVnQktRWVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzMzY2CWZpbGU6TkVYUlVYIEFVRElPXzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMAo0WXQzZGNWVFRLZlVNQnFwaStXNE0ybzhSWHVrTGpxRnYrQXdIa3NadWVaUmYvSTIzZTdTTmM0VmsrRjlwSVAzNHFIL2tBN2R5dUdqcnFMdC9VR05EUT09Cg==",
-      "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.1.0/NEXRUX-AUDIO-Setup-1.1.0.exe",
-      "sha256": "81548cd81a44827f017365d2a06fd23b1bbd5ae4ceb3a4cc2dba88892dba4c89",
-      "size": 28758341
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSREdGZW9ob0VwcU92cUdMWTJjaENjSm5McVoxZmVZb1dSTEErblFnOG9tbXVINUtwMXN0RHd1dTFoRTFqOUhIcE1XOXF2SllWMmRkOHJOTC9kQnFMR1N4bUtnVFZtUndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwMTcwCWZpbGU6TkVYUlVYIEFVRElPXzEuMS4xLWJldGEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjEtYmV0YS4yCm9GTXo3eHVtUUhqcDBvSnJ0UlpsRE5iRTNiamdkK3ptcm1LTWp1Z1hjd3VrTTdFRVJvc3M3T0hCemZ1bHNYd3dHREcrRVF5eWVWcE9IVVlVZEI2L0J3PT0K",
+      "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.1.1-beta.2/NEXRUX-AUDIO-Setup-1.1.1-beta.2.exe",
+      "sha256": "61f6a8714f7c89fe05aebaf6687ec6453d7aa35fae603306f70e8fcdaa1b10e6",
+      "size": 29125911
     }
   },
-  "channel": "stable",
+  "channel": "beta",
   "notes_i18n": {
-    "en": "NEXRUX AUDIO 1.1.0 — Headphone Studio\n- Headphone Studio: a direct EQ for each GoXLR playback channel (System, Game, Chat, Music, Sample) plus an All Channels layer: bass/mid/treble, 10 and 31 bands, parametric, presets, AutoEQ import. It runs inside Windows on the channel itself: no relay, no added delay, faders and routing unchanged, automatic headroom against clipping.\n- Optional and offline: the installer carries Equalizer APO 1.4.2 (free, open source, GNU GPL v2, by Jonas Thedering) unmodified. Nothing is installed until you click \"Enable Headphone Studio\". Its complete source code is attached to this release.\n- Settings → Headphone Studio component: status, version, each channel, repair, restore the original audio settings, remove. GoXLR and GoXLR Mini channels are recognised by their USB id.\n- Undo now covers an app's output change; saved levels include Windows playback device levels.\n- Your profiles, mic, routing, faders, sampler, lighting, Bluetooth, phone pairing and settings are kept. The update switches no EQ on.\nKnown limits: a channel's EQ also reaches the stream mix when that channel is routed to the stream; physical inputs (mic, Line In, Console) are not processed; no compressor or limiter on this path; GoXLR Mini not yet tested on a real device.",
-    "ar": "نكسروكس أوديو 1.1.0 — استوديو السماعات\n- استوديو السماعات: EQ مباشر لكل قناة تشغيل في GoXLR (System وGame وChat وMusic وSample) وطبقة لكل القنوات: Bass/Mid/Treble و10 و31 نطاقًا وEQ بارامتري وإعدادات جاهزة واستيراد AutoEQ. يعمل داخل Windows على القناة نفسها: بلا مرحّل، وبلا تأخير إضافي، والسلايدات والتوجيه كما هي، مع هامش تلقائي يمنع التشبّع.\n- اختياري ويعمل دون إنترنت: يحمل المثبّت Equalizer APO 1.4.2 (مجاني مفتوح المصدر، رخصة GNU GPL v2، من تطوير Jonas Thedering) دون تعديل. لا يُثبَّت شيء حتى تضغط «تفعيل استوديو السماعات». كوده المصدري الكامل مرفق بهذا الإصدار.\n- الإعدادات ← مكوّن استوديو السماعات: الحالة، والإصدار، وكل قناة، والإصلاح، واستعادة إعدادات الصوت الأصلية، والإزالة. يُتعرَّف على قنوات GoXLR وGoXLR Mini بمعرّف USB.\n- التراجع يشمل الآن تغيير مخرج التطبيق، والمستويات المحفوظة تشمل مستويات أجهزة التشغيل في Windows.\n- تبقى بروفايلاتك والمايك والتوجيه والسلايدات والسامبلر والإضاءة وBluetooth والأجهزة المقترنة والإعدادات كما هي. التحديث لا يفعّل أي EQ.\nقيود معروفة: EQ القناة يصل أيضًا إلى مزيج البث إذا كانت القناة موجّهة للبث؛ المداخل الفيزيائية (المايك وLine In وConsole) لا تُعالج؛ لا ضاغط ولا محدِّد في هذا المسار؛ GoXLR Mini لم يُجرَّب بعد على جهاز حقيقي."
+    "en": "Usability and refinement update (fixes and clarity only; beta channel, does not replace 1.1.0 Stable).\nImproved:\n- Faders: every page shows the letter, the channel the fader really controls and its custom screen text, with a notice when a screen names another channel. Nothing is renamed by itself.\n- One set of states everywhere (connected, ready, active, saved but not applied, preview only, paused...), always with words.\n- Headphones & EQ: tabs, and a plain warning when the EQ does not reach your sound yet (0 of 5 channels set up). Graph with axes and values.\n- Application Mixer: running apps first, closed apps folded, search, filters, favourites; drag an app onto a group; each app shows where its sound goes.\n- Audio Routing: \"Who hears what\" in plain words, follow one channel, optional cables; the matrix is in Standard too.\n- Settings with an index and search; Profiles & Automation as tabs, paused rules shown, Test is a dry run; Custom Workspace editor with preview, templates, Save and Cancel.\n- Microphone: clickable chain, mic check, EQ with dB axis; Basic mode keeps the microphone.\n- Arabic: familiar terms, numbers and units in reading order.\nFixed:\n- Mobile Remote: the preview inside the app never connected. Root cause fixed.\n- Words glued together, grey input fields, RGB values cut in narrow windows, lighting model below the window at 200% scaling.\nKnown limits:\n- The phone remote was checked in the app only, not on a real phone.\n- GoXLR Mini and the white model are tested by simulation only.",
+    "ar": "تحديث سهولة الاستخدام والتحسينات (إصلاحات ووضوح فقط؛ قناة Beta، ولا يستبدل الإصدار المستقر 1.1.0).\nتحسينات:\n- السلايدرات: كل صفحة تعرض الحرف والقناة التي يتحكم بها السلايدر فعلًا ونص شاشته المخصص، مع تنبيه حين تذكر الشاشة قناة أخرى. لا يُعاد تسمية أي شيء تلقائيًا.\n- نظام حالات موحّد في كل الصفحات (متصل، جاهز، نشط، محفوظ وغير مطبّق، معاينة فقط، معلّق...) وبالكلمات دائمًا.\n- السماعات والمعادل (EQ): تبويبات، وتنبيه واضح حين لا يصل المعادل إلى صوتك بعد (0 من 5 قنوات مهيأة). رسم بمحاور وقيم.\n- ميكسر التطبيقات: التطبيقات العاملة أولًا والمغلقة مطوية، وبحث وتصفية ومفضلة؛ اسحب التطبيق إلى مجموعة؛ ويظهر مسار صوت كل تطبيق.\n- التوجيه الصوتي: «من يسمع ماذا» بكلمات بسيطة، وتتبّع قناة واحدة، والكابلات اختيارية؛ والمصفوفة متاحة في الوضع القياسي أيضًا.\n- إعدادات بفهرس وبحث؛ الملفات الشخصية والأتمتة في تبويبين مع إظهار القواعد المعلّقة واختبار تجريبي دون تنفيذ؛ ومحرر مساحة العمل المخصصة بمعاينة وقوالب وحفظ وإلغاء.\n- المايك: سلسلة قابلة للنقر، وفحص المايك، ومعادل بمحور ديسيبل؛ والوضع الأساسي يُبقي المايك.\n- العربية: مصطلحات مألوفة، والأرقام والوحدات بترتيب القراءة الصحيح.\nإصلاحات:\n- التحكم من الجوال: المعاينة داخل البرنامج لم تكن تتصل أبدًا. أُصلح السبب الجذري.\n- كلمات ملتصقة، وحقول رمادية، وقيم RGB مقصوصة في النوافذ الضيقة، ومجسم الإضاءة أسفل النافذة بتكبير 200%.\nقيود معروفة:\n- التحكم من الجوال فُحص داخل البرنامج فقط، لا على هاتف فعلي.\n- GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط."
+  },
+  "summary": {
+    "en": [
+      "Clearer faders, states and audio paths on every page",
+      "Settings index, Profiles & Automation tabs, Custom Workspace editor",
+      "Mobile Remote preview fixed"
+    ],
+    "ar": [
+      "سلايدرات وحالات ومسارات صوت أوضح في كل الصفحات",
+      "فهرس للإعدادات، وتبويبات للملفات الشخصية والأتمتة، ومحرر لمساحة العمل",
+      "إصلاح معاينة التحكم من الجوال"
+    ]
+  },
+  "details": {
+    "en": {
+      "new": [
+        "Usability and refinement update (fixes and clarity only; beta channel, does not replace 1.1.0 Stable)."
+      ],
+      "improved": [
+        "Faders: every page shows the letter, the channel the fader really controls and its custom screen text, with a notice when a screen names another channel. Nothing is renamed by itself.",
+        "One set of states everywhere (connected, ready, active, saved but not applied, preview only, paused...), always with words.",
+        "Headphones & EQ: tabs, and a plain warning when the EQ does not reach your sound yet (0 of 5 channels set up). Graph with axes and values.",
+        "Application Mixer: running apps first, closed apps folded, search, filters, favourites; drag an app onto a group; each app shows where its sound goes.",
+        "Audio Routing: \"Who hears what\" in plain words, follow one channel, optional cables; the matrix is in Standard too.",
+        "Settings with an index and search; Profiles & Automation as tabs, paused rules shown, Test is a dry run; Custom Workspace editor with preview, templates, Save and Cancel.",
+        "Microphone: clickable chain, mic check, EQ with dB axis; Basic mode keeps the microphone.",
+        "Arabic: familiar terms, numbers and units in reading order."
+      ],
+      "fixed": [
+        "Mobile Remote: the preview inside the app never connected. Root cause fixed.",
+        "Words glued together, grey input fields, RGB values cut in narrow windows, lighting model below the window at 200% scaling."
+      ],
+      "known": [
+        "The phone remote was checked in the app only, not on a real phone.",
+        "GoXLR Mini and the white model are tested by simulation only."
+      ]
+    },
+    "ar": {
+      "new": [
+        "تحديث سهولة الاستخدام والتحسينات (إصلاحات ووضوح فقط؛ قناة Beta، ولا يستبدل الإصدار المستقر 1.1.0)."
+      ],
+      "improved": [
+        "السلايدرات: كل صفحة تعرض الحرف والقناة التي يتحكم بها السلايدر فعلًا ونص شاشته المخصص، مع تنبيه حين تذكر الشاشة قناة أخرى. لا يُعاد تسمية أي شيء تلقائيًا.",
+        "نظام حالات موحّد في كل الصفحات (متصل، جاهز، نشط، محفوظ وغير مطبّق، معاينة فقط، معلّق...) وبالكلمات دائمًا.",
+        "السماعات والمعادل (EQ): تبويبات، وتنبيه واضح حين لا يصل المعادل إلى صوتك بعد (0 من 5 قنوات مهيأة). رسم بمحاور وقيم.",
+        "ميكسر التطبيقات: التطبيقات العاملة أولًا والمغلقة مطوية، وبحث وتصفية ومفضلة؛ اسحب التطبيق إلى مجموعة؛ ويظهر مسار صوت كل تطبيق.",
+        "التوجيه الصوتي: «من يسمع ماذا» بكلمات بسيطة، وتتبّع قناة واحدة، والكابلات اختيارية؛ والمصفوفة متاحة في الوضع القياسي أيضًا.",
+        "إعدادات بفهرس وبحث؛ الملفات الشخصية والأتمتة في تبويبين مع إظهار القواعد المعلّقة واختبار تجريبي دون تنفيذ؛ ومحرر مساحة العمل المخصصة بمعاينة وقوالب وحفظ وإلغاء.",
+        "المايك: سلسلة قابلة للنقر، وفحص المايك، ومعادل بمحور ديسيبل؛ والوضع الأساسي يُبقي المايك.",
+        "العربية: مصطلحات مألوفة، والأرقام والوحدات بترتيب القراءة الصحيح."
+      ],
+      "fixed": [
+        "التحكم من الجوال: المعاينة داخل البرنامج لم تكن تتصل أبدًا. أُصلح السبب الجذري.",
+        "كلمات ملتصقة، وحقول رمادية، وقيم RGB مقصوصة في النوافذ الضيقة، ومجسم الإضاءة أسفل النافذة بتكبير 200%."
+      ],
+      "known": [
+        "التحكم من الجوال فُحص داخل البرنامج فقط، لا على هاتف فعلي.",
+        "GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط."
+      ]
+    }
   },
   "history": [
+    {
+      "version": "1.1.1-beta.2",
+      "date": "2026-12-16T14:09:32Z",
+      "channel": "beta",
+      "notes": {
+        "en": "Usability and refinement update (fixes and clarity only; beta channel, does not replace 1.1.0 Stable).\nImproved:\n- Faders: every page shows the letter, the channel the fader really controls and its custom screen text, with a notice when a screen names another channel. Nothing is renamed by itself.\n- One set of states everywhere (connected, ready, active, saved but not applied, preview only, paused...), always with words.\n- Headphones & EQ: tabs, and a plain warning when the EQ does not reach your sound yet (0 of 5 channels set up). Graph with axes and values.\n- Application Mixer: running apps first, closed apps folded, search, filters, favourites; drag an app onto a group; each app shows where its sound goes.\n- Audio Routing: \"Who hears what\" in plain words, follow one channel, optional cables; the matrix is in Standard too.\n- Settings with an index and search; Profiles & Automation as tabs, paused rules shown, Test is a dry run; Custom Workspace editor with preview, templates, Save and Cancel.\n- Microphone: clickable chain, mic check, EQ with dB axis; Basic mode keeps the microphone.\n- Arabic: familiar terms, numbers and units in reading order.\nFixed:\n- Mobile Remote: the preview inside the app never connected. Root cause fixed.\n- Words glued together, grey input fields, RGB values cut in narrow windows, lighting model below the window at 200% scaling.\nKnown limits:\n- The phone remote was checked in the app only, not on a real phone.\n- GoXLR Mini and the white model are tested by simulation only.",
+        "ar": "تحديث سهولة الاستخدام والتحسينات (إصلاحات ووضوح فقط؛ قناة Beta، ولا يستبدل الإصدار المستقر 1.1.0).\nتحسينات:\n- السلايدرات: كل صفحة تعرض الحرف والقناة التي يتحكم بها السلايدر فعلًا ونص شاشته المخصص، مع تنبيه حين تذكر الشاشة قناة أخرى. لا يُعاد تسمية أي شيء تلقائيًا.\n- نظام حالات موحّد في كل الصفحات (متصل، جاهز، نشط، محفوظ وغير مطبّق، معاينة فقط، معلّق...) وبالكلمات دائمًا.\n- السماعات والمعادل (EQ): تبويبات، وتنبيه واضح حين لا يصل المعادل إلى صوتك بعد (0 من 5 قنوات مهيأة). رسم بمحاور وقيم.\n- ميكسر التطبيقات: التطبيقات العاملة أولًا والمغلقة مطوية، وبحث وتصفية ومفضلة؛ اسحب التطبيق إلى مجموعة؛ ويظهر مسار صوت كل تطبيق.\n- التوجيه الصوتي: «من يسمع ماذا» بكلمات بسيطة، وتتبّع قناة واحدة، والكابلات اختيارية؛ والمصفوفة متاحة في الوضع القياسي أيضًا.\n- إعدادات بفهرس وبحث؛ الملفات الشخصية والأتمتة في تبويبين مع إظهار القواعد المعلّقة واختبار تجريبي دون تنفيذ؛ ومحرر مساحة العمل المخصصة بمعاينة وقوالب وحفظ وإلغاء.\n- المايك: سلسلة قابلة للنقر، وفحص المايك، ومعادل بمحور ديسيبل؛ والوضع الأساسي يُبقي المايك.\n- العربية: مصطلحات مألوفة، والأرقام والوحدات بترتيب القراءة الصحيح.\nإصلاحات:\n- التحكم من الجوال: المعاينة داخل البرنامج لم تكن تتصل أبدًا. أُصلح السبب الجذري.\n- كلمات ملتصقة، وحقول رمادية، وقيم RGB مقصوصة في النوافذ الضيقة، ومجسم الإضاءة أسفل النافذة بتكبير 200%.\nقيود معروفة:\n- التحكم من الجوال فُحص داخل البرنامج فقط، لا على هاتف فعلي.\n- GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط."
+      },
+      "summary": {
+        "en": [
+          "Clearer faders, states and audio paths on every page",
+          "Settings index, Profiles & Automation tabs, Custom Workspace editor",
+          "Mobile Remote preview fixed"
+        ],
+        "ar": [
+          "سلايدرات وحالات ومسارات صوت أوضح في كل الصفحات",
+          "فهرس للإعدادات، وتبويبات للملفات الشخصية والأتمتة، ومحرر لمساحة العمل",
+          "إصلاح معاينة التحكم من الجوال"
+        ]
+      },
+      "details": {
+        "en": {
+          "new": [
+            "Usability and refinement update (fixes and clarity only; beta channel, does not replace 1.1.0 Stable)."
+          ],
+          "improved": [
+            "Faders: every page shows the letter, the channel the fader really controls and its custom screen text, with a notice when a screen names another channel. Nothing is renamed by itself.",
+            "One set of states everywhere (connected, ready, active, saved but not applied, preview only, paused...), always with words.",
+            "Headphones & EQ: tabs, and a plain warning when the EQ does not reach your sound yet (0 of 5 channels set up). Graph with axes and values.",
+            "Application Mixer: running apps first, closed apps folded, search, filters, favourites; drag an app onto a group; each app shows where its sound goes.",
+            "Audio Routing: \"Who hears what\" in plain words, follow one channel, optional cables; the matrix is in Standard too.",
+            "Settings with an index and search; Profiles & Automation as tabs, paused rules shown, Test is a dry run; Custom Workspace editor with preview, templates, Save and Cancel.",
+            "Microphone: clickable chain, mic check, EQ with dB axis; Basic mode keeps the microphone.",
+            "Arabic: familiar terms, numbers and units in reading order."
+          ],
+          "fixed": [
+            "Mobile Remote: the preview inside the app never connected. Root cause fixed.",
+            "Words glued together, grey input fields, RGB values cut in narrow windows, lighting model below the window at 200% scaling."
+          ],
+          "known": [
+            "The phone remote was checked in the app only, not on a real phone.",
+            "GoXLR Mini and the white model are tested by simulation only."
+          ]
+        },
+        "ar": {
+          "new": [
+            "تحديث سهولة الاستخدام والتحسينات (إصلاحات ووضوح فقط؛ قناة Beta، ولا يستبدل الإصدار المستقر 1.1.0)."
+          ],
+          "improved": [
+            "السلايدرات: كل صفحة تعرض الحرف والقناة التي يتحكم بها السلايدر فعلًا ونص شاشته المخصص، مع تنبيه حين تذكر الشاشة قناة أخرى. لا يُعاد تسمية أي شيء تلقائيًا.",
+            "نظام حالات موحّد في كل الصفحات (متصل، جاهز، نشط، محفوظ وغير مطبّق، معاينة فقط، معلّق...) وبالكلمات دائمًا.",
+            "السماعات والمعادل (EQ): تبويبات، وتنبيه واضح حين لا يصل المعادل إلى صوتك بعد (0 من 5 قنوات مهيأة). رسم بمحاور وقيم.",
+            "ميكسر التطبيقات: التطبيقات العاملة أولًا والمغلقة مطوية، وبحث وتصفية ومفضلة؛ اسحب التطبيق إلى مجموعة؛ ويظهر مسار صوت كل تطبيق.",
+            "التوجيه الصوتي: «من يسمع ماذا» بكلمات بسيطة، وتتبّع قناة واحدة، والكابلات اختيارية؛ والمصفوفة متاحة في الوضع القياسي أيضًا.",
+            "إعدادات بفهرس وبحث؛ الملفات الشخصية والأتمتة في تبويبين مع إظهار القواعد المعلّقة واختبار تجريبي دون تنفيذ؛ ومحرر مساحة العمل المخصصة بمعاينة وقوالب وحفظ وإلغاء.",
+            "المايك: سلسلة قابلة للنقر، وفحص المايك، ومعادل بمحور ديسيبل؛ والوضع الأساسي يُبقي المايك.",
+            "العربية: مصطلحات مألوفة، والأرقام والوحدات بترتيب القراءة الصحيح."
+          ],
+          "fixed": [
+            "التحكم من الجوال: المعاينة داخل البرنامج لم تكن تتصل أبدًا. أُصلح السبب الجذري.",
+            "كلمات ملتصقة، وحقول رمادية، وقيم RGB مقصوصة في النوافذ الضيقة، ومجسم الإضاءة أسفل النافذة بتكبير 200%."
+          ],
+          "known": [
+            "التحكم من الجوال فُحص داخل البرنامج فقط، لا على هاتف فعلي.",
+            "GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط."
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.1.1-beta.1",
+      "date": "2026-12-15T21:27:14Z",
+      "channel": "beta",
+      "notes": {
+        "en": "New:\n- Lighting Studio 2.0: an interactive GoXLR and GoXLR Mini model, black and white, top and perspective views; the model and its colour are detected.\n- Preview before sending (Apply / Cancel) and optional Live Sync, with undo, redo and reset per element, group, section or session.\n- Paint mode: brush, eyedropper, fill same type, copy and paste style, multi-select (Ctrl/Shift).\n- Screen editor (full GoXLR): text, number, icon and invert, with a 128x64 preview drawn as the device does.\n- 14 ready-made lighting profiles, and your own: save, update, duplicate, rename, delete, import and export. They never change volumes, the mic or routing.\n- Lighting cards in the Custom Workspace.\n- Smart update notice when the app opens: Update now, Remind me later, Hide this update, and the full changelog on the Updates page.\nImproved:\n- Confirmed changes: Confirmed is shown only once the app reads the new values back from the GoXLR itself.\n- Tested from 1080p to 4K and ultrawide, at 100% to 200% scaling.\nFixed:\n- In short windows (such as 1080p at 200%) the bottom of every page was cut off below the window.\n- The version number was shown reversed in the Arabic interface.\nKnown limits:\n- The GoXLR Mini and the white model are tested by simulation only.\n- The GoXLR has no brightness setting and no real lights-off: All lights off sets the colours to black.\n",
+        "ar": "جديد:\n- استوديو الإضاءة 2.0: مجسم تفاعلي لـ GoXLR وGoXLR Mini بالأسود والأبيض، بعرض علوي ومنظوري، ويُكتشف الطراز ولونه تلقائيًا.\n- معاينة قبل الإرسال (تطبيق وإلغاء) ومزامنة مباشرة اختيارية، مع تراجع وإعادة وإعادة تعيين لكل عنصر أو مجموعة أو قسم أو للجلسة.\n- وضع الرسم: فرشاة وقطارة وتعبئة نفس النوع ونسخ النمط ولصقه وتحديد متعدد (Ctrl/Shift).\n- محرر الشاشات (GoXLR الكامل): نص ورقم وأيقونة وعكس، بمعاينة 128×64 كما يرسمها الجهاز.\n- 14 ملف إضاءة جاهزًا، وملفاتك: حفظ وتحديث ونسخ وإعادة تسمية وحذف واستيراد وتصدير. لا تغيّر مستويات الصوت ولا المايك ولا التوجيه.\n- بطاقات الإضاءة في مساحة العمل المخصصة.\n- إشعار تحديث ذكي عند فتح البرنامج: تحديث الآن، وذكّرني لاحقًا، وإخفاء هذا التحديث، وسجل تغييرات كامل في صفحة التحديثات.\nتحسينات:\n- تأكيد وصول التغيير: لا يظهر «مؤكد» إلا حين يقرأ البرنامج القيم الجديدة من GoXLR نفسه.\n- الواجهة مختبرة من 1080p إلى 4K والشاشات العريضة، بتكبير من 100% إلى 200%.\nإصلاحات:\n- في النوافذ القصيرة (مثل 1080p بتكبير 200%) كان أسفل كل صفحة يختفي خارج النافذة.\n- رقم الإصدار كان يظهر معكوسًا في الواجهة العربية.\nقيود معروفة:\n- GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط.\n- لا يملك GoXLR إعداد سطوع ولا إطفاءً حقيقيًا للأضواء: «إطفاء كل الأضواء» يضبط الألوان على الأسود.\n"
+      },
+      "summary": {
+        "en": [
+          "Lighting Studio 2.0: an interactive GoXLR model with its real colours",
+          "Preview before sending, paint mode and ready-made lighting profiles",
+          "Smart update notices"
+        ],
+        "ar": [
+          "استوديو الإضاءة 2.0: مجسم تفاعلي لـ GoXLR بألوانه الحقيقية",
+          "معاينة قبل الإرسال ووضع الرسم وملفات إضاءة جاهزة",
+          "إشعارات تحديث ذكية"
+        ]
+      },
+      "details": {
+        "en": {
+          "new": [
+            "Lighting Studio 2.0: an interactive GoXLR and GoXLR Mini model, black and white, top and perspective views; the model and its colour are detected.",
+            "Preview before sending (Apply / Cancel) and optional Live Sync, with undo, redo and reset per element, group, section or session.",
+            "Paint mode: brush, eyedropper, fill same type, copy and paste style, multi-select (Ctrl/Shift).",
+            "Screen editor (full GoXLR): text, number, icon and invert, with a 128x64 preview drawn as the device does.",
+            "14 ready-made lighting profiles, and your own: save, update, duplicate, rename, delete, import and export. They never change volumes, the mic or routing.",
+            "Lighting cards in the Custom Workspace.",
+            "Smart update notice when the app opens: Update now, Remind me later, Hide this update, and the full changelog on the Updates page."
+          ],
+          "improved": [
+            "Confirmed changes: Confirmed is shown only once the app reads the new values back from the GoXLR itself.",
+            "Tested from 1080p to 4K and ultrawide, at 100% to 200% scaling."
+          ],
+          "fixed": [
+            "In short windows (such as 1080p at 200%) the bottom of every page was cut off below the window.",
+            "The version number was shown reversed in the Arabic interface."
+          ],
+          "known": [
+            "The GoXLR Mini and the white model are tested by simulation only.",
+            "The GoXLR has no brightness setting and no real lights-off: All lights off sets the colours to black."
+          ]
+        },
+        "ar": {
+          "new": [
+            "استوديو الإضاءة 2.0: مجسم تفاعلي لـ GoXLR وGoXLR Mini بالأسود والأبيض، بعرض علوي ومنظوري، ويُكتشف الطراز ولونه تلقائيًا.",
+            "معاينة قبل الإرسال (تطبيق وإلغاء) ومزامنة مباشرة اختيارية، مع تراجع وإعادة وإعادة تعيين لكل عنصر أو مجموعة أو قسم أو للجلسة.",
+            "وضع الرسم: فرشاة وقطارة وتعبئة نفس النوع ونسخ النمط ولصقه وتحديد متعدد (Ctrl/Shift).",
+            "محرر الشاشات (GoXLR الكامل): نص ورقم وأيقونة وعكس، بمعاينة 128×64 كما يرسمها الجهاز.",
+            "14 ملف إضاءة جاهزًا، وملفاتك: حفظ وتحديث ونسخ وإعادة تسمية وحذف واستيراد وتصدير. لا تغيّر مستويات الصوت ولا المايك ولا التوجيه.",
+            "بطاقات الإضاءة في مساحة العمل المخصصة.",
+            "إشعار تحديث ذكي عند فتح البرنامج: تحديث الآن، وذكّرني لاحقًا، وإخفاء هذا التحديث، وسجل تغييرات كامل في صفحة التحديثات."
+          ],
+          "improved": [
+            "تأكيد وصول التغيير: لا يظهر «مؤكد» إلا حين يقرأ البرنامج القيم الجديدة من GoXLR نفسه.",
+            "الواجهة مختبرة من 1080p إلى 4K والشاشات العريضة، بتكبير من 100% إلى 200%."
+          ],
+          "fixed": [
+            "في النوافذ القصيرة (مثل 1080p بتكبير 200%) كان أسفل كل صفحة يختفي خارج النافذة.",
+            "رقم الإصدار كان يظهر معكوسًا في الواجهة العربية."
+          ],
+          "known": [
+            "GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط.",
+            "لا يملك GoXLR إعداد سطوع ولا إطفاءً حقيقيًا للأضواء: «إطفاء كل الأضواء» يضبط الألوان على الأسود."
+          ]
+        }
+      }
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-12T19:22:48Z",

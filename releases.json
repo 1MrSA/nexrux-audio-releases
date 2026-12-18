@@ -1,5 +1,17 @@
 [
   {
+    "version": "1.1.1-beta.2",
+    "channel": "beta",
+    "date": "2026-12-16T14:09:32Z",
+    "url": "https://github.com/1MrSA/nexrux-audio-releases/releases/tag/v1.1.1-beta.2",
+    "download": "https://github.com/1MrSA/nexrux-audio-releases/releases/download/v1.1.1-beta.2/NEXRUX-AUDIO-Setup-1.1.1-beta.2.exe",
+    "sha256": "61f6a8714f7c89fe05aebaf6687ec6453d7aa35fae603306f70e8fcdaa1b10e6",
+    "notes": {
+      "en": "Usability and refinement update (fixes and clarity only; beta channel, does not replace 1.1.0 Stable).\nImproved:\n- Faders: every page shows the letter, the channel the fader really controls and its custom screen text, with a notice when a screen names another channel. Nothing is renamed by itself.\n- One set of states everywhere (connected, ready, active, saved but not applied, preview only, paused...), always with words.\n- Headphones & EQ: tabs, and a plain warning when the EQ does not reach your sound yet (0 of 5 channels set up). Graph with axes and values.\n- Application Mixer: running apps first, closed apps folded, search, filters, favourites; drag an app onto a group; each app shows where its sound goes.\n- Audio Routing: \"Who hears what\" in plain words, follow one channel, optional cables; the matrix is in Standard too.\n- Settings with an index and search; Profiles & Automation as tabs, paused rules shown, Test is a dry run; Custom Workspace editor with preview, templates, Save and Cancel.\n- Microphone: clickable chain, mic check, EQ with dB axis; Basic mode keeps the microphone.\n- Arabic: familiar terms, numbers and units in reading order.\nFixed:\n- Mobile Remote: the preview inside the app never connected. Root cause fixed.\n- Words glued together, grey input fields, RGB values cut in narrow windows, lighting model below the window at 200% scaling.\nKnown limits:\n- The phone remote was checked in the app only, not on a real phone.\n- GoXLR Mini and the white model are tested by simulation only.",
+      "ar": "تحديث سهولة الاستخدام والتحسينات (إصلاحات ووضوح فقط؛ قناة Beta، ولا يستبدل الإصدار المستقر 1.1.0).\nتحسينات:\n- السلايدرات: كل صفحة تعرض الحرف والقناة التي يتحكم بها السلايدر فعلًا ونص شاشته المخصص، مع تنبيه حين تذكر الشاشة قناة أخرى. لا يُعاد تسمية أي شيء تلقائيًا.\n- نظام حالات موحّد في كل الصفحات (متصل، جاهز، نشط، محفوظ وغير مطبّق، معاينة فقط، معلّق...) وبالكلمات دائمًا.\n- السماعات والمعادل (EQ): تبويبات، وتنبيه واضح حين لا يصل المعادل إلى صوتك بعد (0 من 5 قنوات مهيأة). رسم بمحاور وقيم.\n- ميكسر التطبيقات: التطبيقات العاملة أولًا والمغلقة مطوية، وبحث وتصفية ومفضلة؛ اسحب التطبيق إلى مجموعة؛ ويظهر مسار صوت كل تطبيق.\n- التوجيه الصوتي: «من يسمع ماذا» بكلمات بسيطة، وتتبّع قناة واحدة، والكابلات اختيارية؛ والمصفوفة متاحة في الوضع القياسي أيضًا.\n- إعدادات بفهرس وبحث؛ الملفات الشخصية والأتمتة في تبويبين مع إظهار القواعد المعلّقة واختبار تجريبي دون تنفيذ؛ ومحرر مساحة العمل المخصصة بمعاينة وقوالب وحفظ وإلغاء.\n- المايك: سلسلة قابلة للنقر، وفحص المايك، ومعادل بمحور ديسيبل؛ والوضع الأساسي يُبقي المايك.\n- العربية: مصطلحات مألوفة، والأرقام والوحدات بترتيب القراءة الصحيح.\nإصلاحات:\n- التحكم من الجوال: المعاينة داخل البرنامج لم تكن تتصل أبدًا. أُصلح السبب الجذري.\n- كلمات ملتصقة، وحقول رمادية، وقيم RGB مقصوصة في النوافذ الضيقة، ومجسم الإضاءة أسفل النافذة بتكبير 200%.\nقيود معروفة:\n- التحكم من الجوال فُحص داخل البرنامج فقط، لا على هاتف فعلي.\n- GoXLR Mini والطراز الأبيض مختبران بالمحاكاة فقط."
+    }
+  },
+  {
     "version": "1.1.0",
     "channel": "stable",
     "date": "2026-12-12T19:22:48Z",
